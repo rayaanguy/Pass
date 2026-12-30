@@ -1,0 +1,45 @@
+body{
+    background-color:#4E8975;
+    font-family: 'Comic Relief', cursive;
+    margin:0;
+    padding:0;
+}
+.container{
+    max-width :800px;
+    margin:50px auto ;
+
+}
+h1{
+    text-align: center;
+    margin-bottom :20px;
+}
+#Expense-form{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+button{
+    background-color:  #022c22;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+form input[type="text"], form input[type="number"]{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 40%;
+}
+select{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 40%;
+    margin: 10px 10px;
+}
+#Expense-Date{
+    border-radius: 10px ;
+}
+.expense-table
