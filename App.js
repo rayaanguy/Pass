@@ -49,7 +49,41 @@ expenseList.addEventListener("click",(e) => {
     }
       
 });
+    filterCategory.addEventListener("change"),(e)=> {
+      const category = e.target.value;
+      if (category === "All"){
+        displayExpenses(expenses);
+      } else {
+        const filteredexpenses = expenses.filter(expense => expense.category === category) ;
+        displayExpenses(filteredexpenses);
+      }
+      
+      });
+   function displayExpenses(expenses){
+     expenseList.inner.HTML = "";
+     expenses.forEach(expense => {
+       const row = document.createElement("tr");
+       row.innerHTML = `<td>${expense.name} </td> 
+       <td>$${expense.amount.toFixed(2)} </td>
+       <td>${expense.category}</td>
+       <td>${expense.date}</td>
+       <td>
+       <button class="edit-btn" data-id= "${expense.id}">Edit</button>
+       <button class ="delete-btn" data-id="${expense.id}">"delete-btn" data-id="${expense.id}">
+       Delete</button> </td>
+       `;
+       expwnseList.appendChild(row);
+     });
+   }
+   function updateTotalAmount(){
+     const total = expenses.reduce((sum,expense)) => sum + expense.amount ,0);
+     totalAmount.textContent = total.toFiced(2);
+   }
     
+     })
+   }
+      }
+    }
     }
 }
  }
