@@ -7,12 +7,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="a">
+  <div class="container">
   <h1>Expense tracker</h1>
   <form id="expense-tracker">
-  <input type="text" id="en" placeholder="Expense Name" required/>
-  <input type="number" id="amnt" placeholder="Expense Amount" required/>
-  </form>
+  <input type="text" id="Expense Name" placeholder="Expense Name" required/>
+  <input type="number" id="Amount" placeholder="Expense Amount" required/>
+  
   <select id="expense-category">
     <option value="food">food</option>
     <option value="transport">transport</option>
@@ -21,7 +21,51 @@
   </select>
     <input type="date" id="expense-date" required/>
     <button type="sumbit">Add expense</button>
+  </form>
   </div>
+
+
+  <div class="Expense Table">
+    <table>
+      <thread>
+        <tr>
+          <th>Expense</th>
+          <th>Amount</th>
+          <th>Date</th>
+          <th>Action</th>
+        </tr>
+      </thread>
+      <tbody id="Expense-list">
+      </tbody>
+    </table>
+    <div class="total-amount">
+      <strong>Total:</strong>
+      $<span id="total-amount">0</span>
+    </div>
+      <div class="filter">
+        <label for="filter-category"></label>
+        <select id="filter-category">
+        <option value="All">
+            All
+          </option>
+            <option value="food">
+            Food
+            </option>
+            <option value="transport">
+            transport
+            </option>
+            <option value="Entertainment">
+            Entertainment
+            </option>
+            <option value="Other">
+            Other
+            </option>
+        </select>
+      </div>
+    
+      </div>
+
+  
   
   <script src="script.js"></script>
 </body>
