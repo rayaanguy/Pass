@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Expense tracker</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="Style.css">
 </head>
 <body>
   <div class="container">
   <h1>Expense tracker</h1>
   <form id="expense-tracker">
-  <input type="text" id="Expense Name" placeholder="Expense Name" required/>
+  <input type="text" id="Expense-name" placeholder="Expense Name" required/>
   <input type="number" id="Amount" placeholder="Expense Amount" required/>
   
   <select id="expense-category">
@@ -20,21 +20,22 @@
     <option value="others">others</option>
   </select>
     <input type="date" id="expense-date" required/>
-    <button type="sumbit">Add expense</button>
+    <button type="submit">Add expense</button>
   </form>
   
 
 
   <div class="Expense Table">
     <table>
-      <thread>
+      <thead>
         <tr>
           <th>Expense Name</th>
           <th>Amount</th>
+          <th>Category</th>
           <th>Date</th>
           <th>Action</th>
         </tr>
-      </thread>
+      </thead>
       <tbody id="Expense-list">
       </tbody>
     </table>
@@ -55,10 +56,10 @@
             <option value="transport">
             transport
             </option>
-            <option value="Entertainment">
+            <option value="entertainment">
             Entertainment
             </option>
-            <option value="Other">
+            <option value="others">
             Other
             </option>
         </select>
