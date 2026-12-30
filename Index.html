@@ -12,9 +12,10 @@
 <body>
   <div class="container">
   <h1>Expense tracker</h1>
+  <p>This is a expense tracker web app helps to track our money and expenses</p>
   <form id="expense-tracker">
   <input type="text" id="Expense-name" placeholder="Expense Name" required/>
-  <input type="number" id="Amount" placeholder="Expense Amount" required/>
+  <input type="number" id="Amount" placeholder="Expense Amount"  step="any" inputmode="decimal" required/>
   
   <select id="expense-category">
     <option value="food">food</option>
@@ -70,7 +71,8 @@
     
       </div>
 
-  
+  <footer>
+    <p>Made with ❤️ by Rayaan</footer>
   
   <script src="App.js"></script>
 </body>
