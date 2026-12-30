@@ -25,14 +25,32 @@ document.addEventListener("DOMContentLoaded",() => {
    updateTotalAmount();
    
    expenseForm.reset();
- });
+ 
 expenseList.addEventListener("click",(e) => {
                  if
                    (e.target.class.list.contains("Delete-btn"))
                  {
-                   const id = parseInt(e.target.dsteset.id);
+                   const id = parseInt(e.target.dataset.id);
+                   expenses = expenses.filter (expense => expense.id !==id ) ;
+                      displayExpenses(expenses);
+                   updateTotalAmount();
                     
                  }
+  if 
+    (e.target.classList.contains("edit-btn")) {
+      const id = parseInt(e.target.dataset.id);
+      const expense = expenses.find(expense => expense.id ===id) ;
+      document.getElementById("expense-name").value = expense.name;
+      document.getElementById("expense-Amount").value = expense.Amount;
+      document.getElementById("expense-category").value = expense.category;
+      document.getElementById("expense-date").value = expense.date;
+          expenses = expenses.filter(expense => expense.id !== id ) ;
+      displayExpenses(expenses);
+    }
+      
+});
+    
+    }
 }
  }
                               
