@@ -42,4 +42,11 @@ select{
 #Expense-Date{
     border-radius: 10px ;
 }
-.expense-table
+.expense-table th , .expense-table tb{ padding: 10px;
+ border: 1px solid #ddd;
+     text-align: left
+}
+.expense-table th{
+    background-color: #f8f8f8;
+    
+}
