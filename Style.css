@@ -7,7 +7,6 @@ body{
 .container{
     max-width :800px;
     margin:50px auto ;
-
 }
 h1{
     text-align: center;
@@ -39,14 +38,26 @@ select{
     width: 40%;
     margin: 10px 10px;
 }
-#Expense-Date{
+#expense-date{
     border-radius: 10px ;
+    padding: 10px;
+    margin: 10px 10px;
+    width: 40%;
 }
-.expense-table th , .expense-table tb{ padding: 10px;
- border: 1px solid #ddd;
-     text-align: left
+.expense-table th , .expense-table tb{ 
+    padding: 10px;
+    border: 1px solid #ddd;
 }
-.expense-table th{
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.expense-table table{
+    width: 100%;
+    border-collapse: collapse;
     background-color: #f8f8f8;
-    
+}
+p{
+    text-align: center;
+    font-size: 18px;
 }
