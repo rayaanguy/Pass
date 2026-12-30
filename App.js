@@ -29,6 +29,10 @@ document.addEventListener("DOMContentLoaded",() => {
 expenseList.addEventListener("click",(e) => {
                  if
                    (e.target.class.list.contains("Delete-btn"))
+                 {
+                   const id = parseInt(e.target.dsteset.id);
+                    
+                 }
 }
  }
                               
